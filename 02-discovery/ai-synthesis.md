@@ -12,5 +12,5 @@
 - **Did the AI catch the specific moment of misery / pain point you found in Step 1?:** It did catch stability.
 - **Did it smooth over a critical frustration into a generic bullet point?:** It did not very confidently get the performance, slowness problems.
 - **Did the AI try to suggest features or a roadmap despite the constraints?:** No, just the curation of problems was returned.
-- **Logic leak / hallucination #1 (e.g., “AI suggested a new search bar feature, roadmap leak”):** Generates too much text - I asked it to quantify according to major problems reported and that helped get a hold of the importance. confidence + Impact 1 to 100 gave better importance.
+- **Logic leak / hallucination #1 (e.g., “AI suggested a new search bar feature, roadmap leak”):** Generates too much text - I asked it to quantify according to major problems reported and that helped get a hold of the importance. confidence + Impact 1 to 100 gave better importance. The offline route availability was a feature that emerged on 3 place, but it requires a market study to see whether to invest (which countries have low coverage, market share, etc).
 - **Logic leak / hallucination #2:** _(not filled in)_
