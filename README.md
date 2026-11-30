@@ -1,8 +1,16 @@
 # My Product: Product Management Final Project, by Nikolay Diakov
 
-> My final project for Product School's **Product Management** certification. One product concept, **StreamLine Spotlight** or **RouteLogic Velocity** (or my own initiative), taken from a raw problem to a launch-ready concept across six in-class labs, no homework required.
+> My final project for Product School's **Product Management** certification. One product concept, **RouteLogic Velocity** , taken from a raw problem to a launch-ready concept across six in-class labs.
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it something like `pm-final-project`, and fill in one folder per module as you go. This is an **individual project**: your work is yours alone.
+## Topic
+
+RouteLogic is logistics platform used by regional delivery fleets. Its success was built on handling immense complexity, an all-in-one suite covering everything from global shipping compliance to executive financial reporting. To the C-suite, RouteLogic is the most powerful operating system a modern logistics business could run.
+
+That expanding scope has opened a gap between administrative power and frontline usefulness. The software is technically superior, but internal data shows a sharp decline in usage among the people responsible for real-time fleet coordination. Your largest enterprise account is trialing a leaner competitor, calling RouteLogic an administrative burden that slows their most time-sensitive work, and the board worries the product's complexity is now hindering the very operations it was meant to speed up.
+
+The challenge: After years of saying yes to everything, RouteLogic has become a collection of specialized features that only a small fraction of customers use, and for the 95% who rely on it daily those extra layers have turned a simple job into a struggle. Work out how to strip the distractions and restore the core value while keeping the high-end enterprise capabilities available so they stay out of the everyday user's way.
+
+The goal: Lead the strategy for RouteLogic Velocity, an initiative to reclaim the product's operational simplicity, auditing the current experience with existing user research to decide which features are essential and which are legacy noise, so the platform proves it can still be the fastest tool on the market.
 
 ---
 
