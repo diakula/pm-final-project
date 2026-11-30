@@ -34,7 +34,6 @@ _One urgent sentence fusing the business risk and the user pain, your pitch for 
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
 > For **all the users**, we will **provide an easier and modern UX and data flow between the basic capabilities in a more aligned and modern manner**, because newcomer (to the market) apps with low cost of AI building complex apps are already eating away the moat of the size of our suite.
 
 ## 6. Cold-read self-review
