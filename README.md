@@ -34,7 +34,7 @@ The goal: Lead the strategy for RouteLogic Velocity, an initiative to reclaim th
 
 _What is your product concept, who is it for, and what's the single bet you're making?_
 
-An AI-enabled context aware dashboard for every role in the logistics operation that presents the existing complex capabilities in a new, more efficient to find, interact with, and flow between manner.
+An AI-enabled context aware dashboard for every role in the logistics operation that presents the existing complex capabilities in a new, more efficient to find, interact with, and flow.
 ___
 
 ## How to submit
