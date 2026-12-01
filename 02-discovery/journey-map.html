@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future State Journey Map | Operational Simplicity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://g.alicdn.com/code/lib/echarts/5.4.3/echarts.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased p-4 md:p-8">
+    <div class="max-w-6xl mx-auto space-y-8">
+
+        <!-- Header Section -->
+        <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-6 mb-6">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 uppercase tracking-wider">
+                        Future State Journey Map
+                    </span>
+                    <h1 class="text-2xl md:text-3xl font-extrabold text-slate-900 mt-2">
+                        Frontline Simplicity & Offline Resilience Journey
+                    </h1>
+                    <p class="text-sm text-slate-500 mt-1">Replacing fragile workarounds with rock-solid execution</p>
+                </div>
+                <div class="flex flex-col text-right">
+                    <span class="text-xs font-medium text-slate-400 uppercase tracking-wider">Strategic Initiative</span>
+                    <span class="text-sm font-bold text-slate-700">Stripping Legacy Noise &bull; Offline-First Reliability</span>
+                </div>
+            </div>
+
+            <!-- Strategy & Value Prop Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/80">
+                    <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Core Strategy</h2>
+                    <p class="text-slate-700 font-medium">Reclaim operational simplicity by stripping away legacy noise and ensuring the tool is the fastest for everyday work.</p>
+                </div>
+                <div class="bg-indigo-50/50 rounded-xl p-4 border border-indigo-100">
+                    <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-1">Target Persona</h2>
+                    <p class="text-slate-700 font-medium">High-volume regional delivery driver running 40+ multi-stop routes across variable cellular coverage zones every day.</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Visual Timeline Overview -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Shift Progression Timeline
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative">
+                <!-- Step 1 -->
+                <div class="relative bg-gradient-to-b from-blue-50/80 to-white rounded-xl p-5 border border-blue-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-lg bg-blue-600 text-white font-bold flex items-center justify-center text-sm shadow">01</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-blue-100 text-blue-800">Depot Launch</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm">One-Tap Launch & Offline Route Pre-Caching</h3>
+                        <p class="text-xs text-slate-500 mt-2">Zero-latency SQLite local cache locks entire 40+ stop manifest instantly.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-blue-100 text-[11px] text-blue-700 font-medium">
+                        Replaces: Morning screenshot galleries & paper printing
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative bg-gradient-to-b from-amber-50/80 to-white rounded-xl p-5 border border-amber-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-lg bg-amber-600 text-white font-bold flex items-center justify-center text-sm shadow">02</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-800">In Transit</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm">Resilient Dead-Zone Transit & Navigation</h3>
+                        <p class="text-xs text-slate-500 mt-2">Seamless offline fallback eliminates Android memory crashes and whiteouts.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-amber-100 text-[11px] text-amber-700 font-medium">
+                        Replaces: 20-min roadside breakdown & dispatch calls
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative bg-gradient-to-b from-emerald-50/80 to-white rounded-xl p-5 border border-emerald-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold flex items-center justify-center text-sm shadow">03</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Doorstep</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm">Frictionless Delivery & Proof-of-Delivery</h3>
+                        <p class="text-xs text-slate-500 mt-2">One-handed single-tap completion with reliable background photo queueing.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-emerald-100 text-[11px] text-emerald-700 font-medium">
+                        Replaces: 3-screen maze & WhatsApp confirmations
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative bg-gradient-to-b from-purple-50/80 to-white rounded-xl p-5 border border-purple-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="w-8 h-8 rounded-lg bg-purple-600 text-white font-bold flex items-center justify-center text-sm shadow">04</span>
+                            <span class="text-xs font-semibold px-2 py-0.5 rounded bg-purple-100 text-purple-800">Shift Wrap</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm">Dynamic Sync & Effortless Shift Close</h3>
+                        <p class="text-xs text-slate-500 mt-2">Immediate push reassignment sync and automated one-touch shift reconciliation.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-purple-100 text-[11px] text-purple-700 font-medium">
+                        Replaces: Stale routing & end-of-day paper reconciliation
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed 4-Stage Breakdown -->
+        <section class="space-y-6">
+            <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                Detailed 4-Stage Journey Specification
+            </h2>
+
+            <!-- Stage 1 Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="bg-blue-600 px-6 py-4 flex items-center justify-between text-white">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/20 font-bold flex items-center justify-center text-sm">1</span>
+                        <h3 class="font-bold text-base md:text-lg">Stage 1: One-Tap Launch & Offline Route Pre-Caching</h3>
+                    </div>
+                    <span class="text-xs bg-blue-700 px-3 py-1 rounded-full font-medium">Depot Phase</span>
+                </div>
+                <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-blue-500"></span> User Action
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Taps 'Start Route' on home screen &rarr; Accesses 40+ stop sequence in two seconds.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Reviews prioritized daily stop sequence &rarr; Eliminates morning paper printing and gallery screenshots.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-slate-500"></span> Internal State
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Sync engine writes manifest locally &rarr; Guarantees zero-latency access regardless of cellular signal.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Client validates memory footprint &rarr; Prevents 40-stop payload crashes before vehicle rollout.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50/50 rounded-xl p-4 border border-red-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-red-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-red-500"></span> Pain Point Addressed
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Bypasses buried multi-level menus &rarr; Eliminates pre-shift driver frustration and depot delays.</li>
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Pre-caches entire delivery schedule &rarr; Removes driver anxiety over mid-shift route disappearance.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage 2 Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="bg-amber-600 px-6 py-4 flex items-center justify-between text-white">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/20 font-bold flex items-center justify-center text-sm">2</span>
+                        <h3 class="font-bold text-base md:text-lg">Stage 2: Resilient Dead-Zone Transit & Navigation</h3>
+                    </div>
+                    <span class="text-xs bg-amber-700 px-3 py-1 rounded-full font-medium">Road Transit Phase</span>
+                </div>
+                <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-amber-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-amber-500"></span> User Action
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Drives into zero-cellular dead zone &rarr; Navigates seamlessly without route stutter or reloads.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Selects next customer stop &rarr; Launches turn-by-turn guidance instantly from local cache.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-slate-500"></span> Internal State
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">App detects lost network connectivity &rarr; Seamlessly shifts to offline-first local execution.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Background thread protects route state &rarr; Prevents Android memory crashes on large manifests.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50/50 rounded-xl p-4 border border-red-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-red-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-red-500"></span> Pain Point Addressed
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Eliminates mid-route white screen crashes &rarr; Saves twenty minutes wasted idling on roadside.</li>
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Maintains full route persistence offline &rarr; Eliminates panicked phone calls to dispatch.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage 3 Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="bg-emerald-600 px-6 py-4 flex items-center justify-between text-white">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/20 font-bold flex items-center justify-center text-sm">3</span>
+                        <h3 class="font-bold text-base md:text-lg">Stage 3: Frictionless Doorstep Delivery & Proof-of-Delivery</h3>
+                    </div>
+                    <span class="text-xs bg-emerald-700 px-3 py-1 rounded-full font-medium">Delivery Execution Phase</span>
+                </div>
+                <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500"></span> User Action
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Snaps package photo at doorstep &rarr; Captures proof-of-delivery with immediate visual confirmation.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Taps single completion button one-handed &rarr; Closes stop instantly in rain without menus.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-slate-500"></span> Internal State
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Camera pipeline queues photo locally &rarr; Guarantees zero upload stalls or silent failures.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Sync engine records local timestamp &rarr; Enqueues automated background cloud sync when connected.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50/50 rounded-xl p-4 border border-red-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-red-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-red-500"></span> Pain Point Addressed
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Replaces three-tap completion maze &rarr; Cuts stop completion time by seventy percent.</li>
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Provides clear success confirmation badges &rarr; Stops drivers retaking duplicate photos in frustration.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage 4 Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="bg-purple-600 px-6 py-4 flex items-center justify-between text-white">
+                    <div class="flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-white/20 font-bold flex items-center justify-center text-sm">4</span>
+                        <h3 class="font-bold text-base md:text-lg">Stage 4: Dynamic Sync & Effortless Shift Close</h3>
+                    </div>
+                    <span class="text-xs bg-purple-700 px-3 py-1 rounded-full font-medium">Completion & Alignment Phase</span>
+                </div>
+                <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-purple-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-purple-500"></span> User Action
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Receives prominent audio-visual banner &rarr; Acknowledges dispatch route reassignments without calling terminal.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Taps 'Complete Shift' after final delivery &rarr; Reconciles daily stops automatically without paperwork.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-slate-500"></span> Internal State
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Background worker flushes queued proofs &rarr; Restores real-time fleet visibility on dispatch dashboard.</li>
+                            <li class="p-2 rounded bg-white border border-slate-200 shadow-xs font-medium">Bi-directional sync pushes route updates &rarr; Aligns vehicle sequence with dispatch plans instantly.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-red-50/50 rounded-xl p-4 border border-red-200">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-red-700 mb-3 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-red-500"></span> Pain Point Addressed
+                        </h4>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Eliminates 15-minute dispatch propagation delays &rarr; Prevents drivers navigating miles in wrong direction.</li>
+                            <li class="p-2 rounded bg-white border border-red-100 shadow-xs font-medium">Automates digital stop reconciliation &rarr; Eliminates shadow WhatsApp messages and paper manifests.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3 Competitive Advantages Over Manual Workarounds -->
+        <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                3 Competitive Advantages Over Manual Workarounds
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Advantage 1 -->
+                <div class="bg-gradient-to-br from-slate-50 to-blue-50/40 rounded-xl p-5 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-blue-100 text-blue-700 font-bold flex items-center justify-center mb-4">
+                            01
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-base mb-2">Dynamic Agility vs. Static Dead Ends</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Paper manifests and screenshot galleries freeze stale sequences in time. When cancellations, delays, or emergency reassignments occur, static images force drivers into wrong-way transit. The platform adapts dynamically while preserving offline resilience.
+                        </p>
+                    </div>
+                    <div class="text-[11px] font-semibold text-blue-700 bg-white p-2.5 rounded-lg border border-blue-100 shadow-xs">
+                        &check; Zero dead-end detours or blind-spot transit
+                    </div>
+                </div>
+
+                <!-- Advantage 2 -->
+                <div class="bg-gradient-to-br from-slate-50 to-emerald-50/40 rounded-xl p-5 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-emerald-100 text-emerald-700 font-bold flex items-center justify-center mb-4">
+                            02
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-base mb-2">Automated Telemetry vs. Administrative Bleed</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Texting dispatchers on WhatsApp and manually retaking failed photo uploads bleeds 20+ minutes per driver per shift. Offline-first local photo queues and automatic sync restore dispatch visibility without frontline administrative overhead.
+                        </p>
+                    </div>
+                    <div class="text-[11px] font-semibold text-emerald-700 bg-white p-2.5 rounded-lg border border-emerald-100 shadow-xs">
+                        &check; 20+ minutes saved per driver shift
+                    </div>
+                </div>
+
+                <!-- Advantage 3 -->
+                <div class="bg-gradient-to-br from-slate-50 to-purple-50/40 rounded-xl p-5 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-purple-100 text-purple-700 font-bold flex items-center justify-center mb-4">
+                            03
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-base mb-2">Single-Device Focus vs. Hazardous Fragmentation</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Juggling a camera roll, paper clipboards, and third-party map apps while driving creates cognitive exhaustion and roadside hazards. Consolidating the core 5% of functionality into high-speed, one-handed workflows keeps drivers safe and confident.
+                        </p>
+                    </div>
+                    <div class="text-[11px] font-semibold text-purple-700 bg-white p-2.5 rounded-lg border border-purple-100 shadow-xs">
+                        &check; 70% reduction in doorstep interaction time
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-xs text-slate-400 py-4">
+            Future State Delivery Experience Initiative &bull; Operational Simplicity Product Architecture
+        </footer>
+
+    </div>
+</body>
+</html>
