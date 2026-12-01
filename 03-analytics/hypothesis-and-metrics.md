@@ -41,6 +41,6 @@ Based on the strugglest to compensate by many workarounds, as evidenced by the l
 
 | Metric | Type | Target | Why it matters |
 |---|---|---|---|
-| _North-star_ | | _____ | _____ |
-| _Leading indicator_ | | _____ | _____ |
-| _Guardrail_ | | _____ | _____ |
+| _North-star_ | Adoption | 60% | Demonstrated the clutter OR bad UX |
+| _Leading indicator_ | CSAT | 3.5 | Direct measure of the dislike |
+| _Guardrail_ | Core dispatch | 4 | Without this the core mission disolves |
