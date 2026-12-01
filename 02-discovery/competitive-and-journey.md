@@ -14,4 +14,4 @@ Physical Paper Manifests & Clipboards, Direct Voice Calls to Dispatch, SMS & Con
 - **The process, the 3–5 manual steps they take:** Pre-Shift Defensive Prep, The Mid-Shift Collapse, Emergency Roadside Triage, Voice Dispatch Rescue, Disconnected Navigation & Manual Delivery, End-of-Shift Reconciliation
 - **Core frustration, where the process feels most "broken":** A driver juggling packages in the rain (UXR-01) cannot safely or realistically juggle physical paper, a camera roll, a phone dialer, and a steering wheel. The manual workaround introduces immense friction and increases road-safety risks.
 - **The evidence, a quote or behavior from the research:** “We’re evaluating a leaner competitor that just does routing well”
-- **Journey map, a shareable link or the map file you committed:** TODO
+- **Journey map, a shareable link or the map file you committed:** [journey-map.html](journey-map.html)
