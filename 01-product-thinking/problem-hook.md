@@ -28,13 +28,13 @@ _The specific point where the product fails the user, forcing a manual workaroun
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve the difficulties that the user experiences to make sense of the complex flow between the different capabilities of the legacy suite.
+> Drivers can lose their route mid-shift, work from stale assignments, or find the app unusable when connectivity drops. These failures—compounded by slow, hard-to-find core workflows—push teams back to calls, WhatsApp, screenshots, and paper. The result is a product with valuable capabilities but declining frontline trust, adoption, and renewal confidence.
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **all the users**, we will **provide an easier and modern UX and data flow between the basic capabilities in a more aligned and modern manner**, because newcomer (to the market) apps with low cost of AI building complex apps are already eating away the moat of the size of our suite.
+> A dependable delivery platform that keeps routes and stop details available—even when connectivity drops—and keeps drivers and dispatchers aligned as plans change. Drivers can complete essential tasks and confirm proof of delivery quickly, with clear feedback that actions succeeded. By making everyday delivery work reliable and simple, the platform helps teams spend less time on workarounds and more time completing stops with confidence.
 
 ## 6. Cold-read self-review
 
