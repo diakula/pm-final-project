@@ -4,9 +4,43 @@
 > Do the lab in the **Module 1 · Exercise 1 Guide** (linked from the Module 1 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
 > It's the discovery groundwork behind your `problem-hook.md`.
 
-## Responses
+**Central insight:** The product offers valuable breadth, but frontline users experience a fragile and cumbersome daily workflow. Reliability gaps and task friction drive manual workarounds, weaken trust and adoption, and put renewal confidence at risk.
 
-- **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** The unit of measure , standardised over the whole landscape (ml/dl/l/oz). We have too many versions in various systems.
-- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** One tap serving sizes.
-- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** Yes, focus is increased and on the right pieces.
-- **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** The PM provides the guidance, where the "glorified search engine" filters out based on it. Utilising "thinking" models may help further iterate over conflicts in branches of the map, inconsistencies, as originally those are statistical (search relevance hits), rather than logically fitting together.
+## 1. Technical stability
+- Mid-route crashes can lose remaining stops.
+- Route lists are unavailable offline in rural areas.
+- Proof-of-delivery photos can be slow to upload or fail without clear confirmation.
+- Drivers use screenshots and paper manifests as backups.
+
+## 2. Core-task UX and discovery
+- Marking a delivery complete takes multiple screens.
+- Frequently used actions are buried under feature-heavy menus.
+- Onboarding and failed-delivery reporting are difficult to find.
+- Drivers say they use only a small fraction of the available features.
+
+## 3. Platform sync and coordination
+- Reassigned routes can take several minutes to reach drivers.
+- Dispatcher dashboards can show stale driver statuses.
+- Teams fall back to calls and WhatsApp to coordinate.
+- Users question whether the app reflects the current operational state.
+
+## 4. Route optimization fit
+- Road closures and local access constraints are missed.
+- Loading docks and other route realities are not consistently reflected.
+- Drivers frequently override recommendations.
+- Repeated overrides reduce confidence in optimization.
+
+## 5. Workarounds and user signals
+- Drivers text dispatch instead of completing tasks in the app.
+- WhatsApp becomes the practical coordination channel.
+- Screenshots and paper manifests provide backup.
+- Drivers prioritize speed and reliability over new features.
+
+## 6. Business consequences
+- Time is lost recovering routes and coordinating manually.
+- Frontline adoption and confidence are weakened.
+- Operations users still value the product’s powerful reporting.
+- Renewal is at risk, and a leaner competitor is being evaluated.
+
+## Overall tension
+The product’s breadth and administrative value are recognized, but frontline reliability and ease of execution limit its day-to-day value. When the app fails or makes routine work cumbersome, users maintain parallel manual systems, reducing trust in it as the shared source of truth.
