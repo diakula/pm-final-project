@@ -27,7 +27,7 @@ Steps in workaround: Pre-Shift Defensive Prep, The Mid-Shift Collapse, Emergency
 - **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** Role: High-volume regional delivery driver running 40+ multi-stop routes across variable cellular coverage zones every day. Goal: Complete scheduled deliveries efficiently, safely, and on time without having technology disrupt their physical workflow or delay their shift end. Friction confirmed: loosing time on crucial steps of the bookkeeping of the process.
 - **Problem you are solving , one sentence describing the specific friction this initiative removes:** The manual workaround introduces immense friction and increases road-safety risks and low productivity.
 - **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Higher productivity and no fear for safety.
-- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** CSAT on reporting and scheduling.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** In-App Route Completion Rate - the percentage of scheduled daily routes and stops completed and confirmed entirely within the app without reverting to manual workarounds (paper, WhatsApp, or dispatch phone calls).
 - **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** CSAT core dispatch.
 - **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** 2 weeks after rollout.
 - **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on the strugglest to compensate by many workarounds, as evidenced by the lost time measured, and low CSAT on reporting and scheduling, I believe that solving the productivity and safety problems will result in reversing the trend. I will make sure that the core dispatch CSAT should remain good levels within the 2 weeks.
@@ -39,8 +39,10 @@ Based on the strugglest to compensate by many workarounds, as evidenced by the l
 
 ## Success metrics
 
+**In-App Route Completion Rate** - The percentage of scheduled daily routes and stops completed and confirmed entirely within the app without reverting to manual workarounds (paper, WhatsApp, or dispatch phone calls).
+
 | Metric | Type | Target | Why it matters |
 |---|---|---|---|
-| _North-star_ | Adoption | 60% | Demonstrated the clutter OR bad UX |
+| _North-star_ | Adoption | 60% | In-App Route Completion Rate |
 | _Leading indicator_ | CSAT | 3.5 | Direct measure of the dislike |
 | _Guardrail_ | Core dispatch | 4 | Without this the core mission disolves |
