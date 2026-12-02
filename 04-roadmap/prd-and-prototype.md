@@ -66,15 +66,15 @@ The feature is designed to reduce time spent navigating compliance steps during 
 - Automatic background submission queue; drivers retry manually when connected.
 - Android route-crash and offline stop-list fixes (BUG-2031 and BUG-2050)—critical, but separate from B1.
 ### Edge cases & safety guard
-- | Unhappy path | Required behavior |
-- |---|---|
-- | Signal drops while the driver is answering | Keep the draft on the device and show **Saved on device—not submitted**. |
-- | Driver taps Submit while offline | Preserve answers, explain that submission failed, and offer a manual retry when connected. |
-- | Request times out after Submit | Check the server’s status before retrying; do not create a duplicate checklist. |
-- | A pre-filled value is missing or appears wrong | Leave missing values blank; let the driver correct values before submission. |
-- | Required answer or attestation is missing | Identify the item and block submission. |
-- | Active route changes while a draft is open | Keep the draft tied to its original route; require review before submitting against the current route. |
-- | Device cannot save the draft | Warn the driver immediately; do not imply their answers are protected. |
+| Unhappy path | Required behavior |
+|---|---|
+| Signal drops while the driver is answering | Keep the draft on the device and show **Saved on device—not submitted**. |
+| Driver taps Submit while offline | Preserve answers, explain that submission failed, and offer a manual retry when connected. |
+| Request times out after Submit | Check the server’s status before retrying; do not create a duplicate checklist. |
+| A pre-filled value is missing or appears wrong | Leave missing values blank; let the driver correct values before submission. |
+| Required answer or attestation is missing | Identify the item and block submission. |
+| Active route changes while a draft is open | Keep the draft tied to its original route; require review before submitting against the current route. |
+| Device cannot save the draft | Warn the driver immediately; do not imply their answers are protected. |
 - **It must NEVER** silently discard answers, pre-check an attestation, submit on the driver’s behalf, label a local save as **Submitted**, or attach a checklist to the wrong route.
 ### Decision log
 - Ship a driver-facing checklist, not a new compliance platform. Reuse existing route context and compliance data; exclude a rules engine, checklist builder, audit export, and coordinator dashboard so the small team can deliver the core flow.
