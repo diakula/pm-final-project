@@ -91,4 +91,4 @@ The feature is designed to reduce time spent navigating compliance steps during 
 - **Won't (now):** A new compliance rules engine, checklist builder, or audit-export workflow.; AI-generated answers or automatic submission without driver review.; A coordinator dashboard, daily-report automation, or shift-handoff redesign.; A claim that B1 fixes Android route crashes or offline stop-list caching (BUG-2031/2050); those require separate work.
 
 ---
-**Builder hook:** Build a working prototype based on this PRD. Use the User Story as the core flow, Functional Requirements as build constraints, and prioritize speed and clarity over visual complexity.
+**Builder hook:** Build a visual prototype based on this PRD. Use the User Story as the core flow, Functional Requirements as build constraints, and prioritize speed and clarity over visual complexity. Fit a phone window frame. The prototype controls can be outside.
